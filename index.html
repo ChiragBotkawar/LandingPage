@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Edelweiss Mutual Fund - Start SIP with Rs. 100 and grow your wealth through disciplined investing." />
+  <title>Edelweiss Mutual Fund - SIP Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#" aria-label="Edelweiss Mutual Fund home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M7.4 12c2.4-4.2 6.8-4.2 9.2 0-2.4 4.2-6.8 4.2-9.2 0Z" fill="currentColor" /></svg></span>
+        <span class="brand-copy"><strong>Edelweiss</strong><small>Mutual Fund</small></span>
+      </a>
+      <a class="button button-small" href="#schemes">Quick Invest <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>SIP.</span> Just one solution for all your dreams</h1>
+          <p>Whether it's a Europe trip, your child's education, your first home or an early retirement, a disciplined SIP turns small monthly steps into life-defining milestones.</p>
+          <form class="search-bar" action="#schemes">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" placeholder="Search for mutual funds & schemes" aria-label="Search mutual funds and schemes" />
+            <button class="button" type="submit">Start SIP <i class="bi bi-arrow-right-circle-fill"></i></button>
+          </form>
+        </div>
+        <div class="hero-visual" aria-label="SIP growth examples">
+          <article class="sip-card ghost green-card" aria-hidden="true"><strong>Rs. 3,000 / month</strong><span>Rs. 3,000 a month, growing to Rs. 16.56L over 15 years.</span><div class="mini-bars"><i></i><i></i><i></i></div></article>
+          <article class="sip-card ghost coral-card" aria-hidden="true"><strong>Rs. 8,000 / month</strong><span>Quietly compounding into long-term wealth.</span><div class="mini-bars"><i></i><i></i></div></article>
+          <article class="sip-card main-card">
+            <strong>Rs. 5,000 / month</strong>
+            <span>Rs. 5,000 a month, quietly compounding into Rs. 27.60L over 15 years.</span>
+            <div class="bar-chart" aria-label="SIP value rises from Rs. 4.24L in 5 years to Rs. 27.60L in 15 years">
+              <div><b>5Y</b><i style="height:32px"></i><em>Rs. 4.24 L</em></div><div><b>7Y</b><i style="height:40px"></i><em>Rs. 6.85 L</em></div><div><b>10Y</b><i style="height:56px"></i><em>Rs. 12.28 L</em></div><div><b>15Y</b><i style="height:84px"></i><em>Rs. 27.60 L</em></div>
+            </div>
+            <a class="card-cta" href="#calculator">Start this SIP</a>
+          </article>
+          <div class="hero-dots" aria-hidden="true"><button><i class="bi bi-chevron-left"></i></button><span></span><span></span><span></span><button><i class="bi bi-chevron-right"></i></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section" id="calculator" aria-labelledby="calculator-title">
+      <div class="container">
+        <span class="eyebrow">Projected SIP Growth</span>
+        <h2 id="calculator-title">Watch your wealth grow with your monthly SIP</h2>
+        <div class="calculator-grid">
+          <div class="panel input-panel">
+            <label>
+              <span>
+                <span class="input-icon-box"><i class="bi bi-wallet2"></i></span>
+                Monthly Investment
+                <b id="monthlyLabel">₹10,000</b>
+              </span>
+              <input id="monthly" type="range" min="500" max="500000" step="500" value="10000" />
+              <small><em>₹500</em><em>₹5,00,000</em></small>
+            </label>
+            <label>
+              <span>
+                <span class="input-icon-box"><i class="bi bi-calendar-range"></i></span>
+                Investment Period
+                <b id="yearsLabel">15 Years</b>
+              </span>
+              <input id="years" type="range" min="1" max="30" step="1" value="15" />
+              <small><em>1 Year</em><em>30 Years</em></small>
+            </label>
+            <label>
+              <span>
+                <span class="input-icon-box"><i class="bi bi-graph-up-arrow"></i></span>
+                Expected Return Rate (p.a.)
+                <b id="rateLabel">12.93%</b>
+              </span>
+              <input id="rate" type="range" min="2" max="30" step="0.01" value="12.93" />
+              <small><em>2%</em><em>12.93%</em></small>
+            </label>
+          </div>
+          
+          <div class="panel result-panel">
+            <div class="result-header">
+              <div class="future-val-box">
+                <span class="result-eyebrow">ESTIMATED FUTURE VALUE</span>
+                <strong id="futureValue">₹50.46 L</strong>
+              </div>
+              <div class="result-summary">
+                <div>
+                  <span class="sum-label">Total Invested</span>
+                  <b id="investedValue" class="sum-val blue-val">₹18.00 L</b>
+                </div>
+                <div>
+                  <span class="sum-label">Total Est. Returns</span>
+                  <b id="returnsValue" class="sum-val green-val">₹32.46 L</b>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-container">
+              <div class="chart-header">
+                <span class="chart-title">VALUE OVER TIME</span>
+                <button type="button" class="view-btn">Yearly View</button>
+              </div>
+              <div class="chart-body">
+                <div class="y-axis">
+                  <span>₹60L</span>
+                  <span>₹40L</span>
+                  <span>₹20L</span>
+                  <span>0</span>
+                </div>
+                <div class="sparkline" aria-label="Projected value over time">
+                  <div id="sparkBadge" class="spark-badge">
+                    <span id="sparkLabel">₹50.46 L</span>
+                    <i class="badge-dot"></i>
+                  </div>
+                  <svg viewBox="0 0 520 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="growthFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#8cd033" stop-opacity=".25" />
+                        <stop offset="100%" stop-color="#8cd033" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path id="areaPath" fill="url(#growthFill)"></path>
+                    <path id="linePath" fill="none" stroke="#8cd033" stroke-width="3.5" stroke-linecap="round"></path>
+                    <circle id="endDot" r="5" fill="#8cd033"></circle>
+                  </svg>
+                </div>
+              </div>
+              <div class="chart-labels">
+                <span>Today</span>
+                <span>Year 5</span>
+                <span>Year 10</span>
+                <span>Year 15</span>
+              </div>
+            </div>
+
+            <div class="result-cta">
+              <div class="cta-text">
+                <span class="sub-text">The Earlier you start</span>
+                <strong class="main-text">The greater your wealth is</strong>
+              </div>
+              <a class="button calc-btn" href="#schemes">
+                <span class="btn-arrow-circle"><i class="bi bi-arrow-up-right"></i></span>
+                Start the SIP Today
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="schemes-section" id="schemes" aria-labelledby="schemes-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Schemes</span>
+            <h2 id="schemes-title">Find a scheme that matches your investment journey</h2>
+            <p>A curated selection across equity, hybrid, debt and international categories.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Scheme categories">
+            <button class="active" type="button">All</button>
+            <button type="button">Equity</button>
+            <button type="button">Hybrid</button>
+            <button type="button">Debt</button>
+          </div>
+        </div>
+        <div class="scheme-table" role="table" aria-label="Mutual fund schemes">
+          <div class="scheme-head" role="row">
+            <span>Scheme</span>
+            <span>Risk</span>
+            <span>1Y Returns</span>
+            <span>3Y Returns</span>
+            <span>5Y Returns</span>
+            <span>Min SIP</span>
+            <span></span>
+          </div>
+          <article class="scheme-row" role="row" data-category="Equity">
+            <div><small>Equity - Large Cap</small><strong>Edelweiss Large Cap Fund</strong></div>
+            <span class="risk high"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Very High</span>
+            <b>24.8%</b><b>18.2%</b><b>15.6%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+          <article class="scheme-row" role="row" data-category="Equity">
+            <div><small>Equity - Mid Cap</small><strong>Edelweiss Mid Cap Fund</strong></div>
+            <span class="risk high"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Very High</span>
+            <b>38.2%</b><b>26.1%</b><b>22.4%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+          <article class="scheme-row" role="row" data-category="Equity">
+            <div><small>Equity - Flexi Cap</small><strong>Edelweiss Flexi Cap Fund</strong></div>
+            <span class="risk high"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Very High</span>
+            <b>29.5%</b><b>21.7%</b><b>18.9%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+          <article class="scheme-row" role="row" data-category="Hybrid">
+            <div><small>Hybrid</small><strong>Edelweiss Balanced Advantage</strong></div>
+            <span class="risk mid"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Moderate</span>
+            <b>18.4%</b><b>14.6%</b><b>13.1%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+          <article class="scheme-row" role="row" data-category="Equity">
+            <div><small>International Equity</small><strong>Edelweiss US Technology FoF</strong></div>
+            <span class="risk high"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Very High</span>
+            <b>42.1%</b><b>19.8%</b><b>20.5%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+          <article class="scheme-row" role="row" data-category="Debt">
+            <div><small>Debt - Liquid</small><strong>Edelweiss Liquid Fund</strong></div>
+            <span class="risk low"><span class="risk-bars"><i></i><i></i><i></i><i></i></span> Low</span>
+            <b>7.2%</b><b>5.9%</b><b>5.6%</b><em>₹100</em>
+            <a href="#" class="invest-btn">Invest <span class="btn-icon-circle"><i class="bi bi-arrow-up-right"></i></span></a>
+          </article>
+        </div>
+        <div class="schemes-action">
+          <a class="button-outline-lg" href="#">View all schemes &rarr;</a>
+        </div>
+        <p class="fineprint">Past performance does not guarantee future returns. Mutual fund investments are subject to market risks. Please read all scheme related documents carefully before investing.</p>
+      </div>
+    </section>
+
+    <section class="myths-section" aria-labelledby="myths-title">
+      <div class="container">
+        <h2 id="myths-title">Myth vs Fact: <span>SIP</span> edition</h2>
+        <p class="myths-subtitle">Three things people get wrong about Systematic Investment Plans, and what the reality actually is.</p>
+        <div class="myth-grid">
+          <article class="myth-card">
+            <div class="myth-content">
+              <span class="badge badge-myth">MYTH</span>
+              <h3 class="myth-quote">"SIPs only work in a rising market."</h3>
+              <div class="hover-prompt">HOVER TO REVEAL &rarr;</div>
+            </div>
+            <div class="fact-content">
+              <span class="badge badge-fact">FACT</span>
+              <p class="fact-text"><strong>Fact:</strong> SIPs can benefit from market dips through rupee-cost averaging, because you buy more units when prices are lower.</p>
+              <div class="hover-prompt fact-prompt">&larr; BACK TO MYTH</div>
+            </div>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-content">
+              <span class="badge badge-myth">MYTH</span>
+              <h3 class="myth-quote">"SIPs and mutual funds are the same thing."</h3>
+              <div class="hover-prompt">HOVER TO REVEAL &rarr;</div>
+            </div>
+            <div class="fact-content">
+              <span class="badge badge-fact">FACT</span>
+              <p class="fact-text"><strong>Fact:</strong> A mutual fund is the investment product. SIP is a disciplined way to invest into it every month.</p>
+              <div class="hover-prompt fact-prompt">&larr; BACK TO MYTH</div>
+            </div>
+          </article>
+
+          <article class="myth-card">
+            <div class="myth-content">
+              <span class="badge badge-myth">MYTH</span>
+              <h3 class="myth-quote">"You need a large amount to start a SIP."</h3>
+              <div class="hover-prompt">HOVER TO REVEAL &rarr;</div>
+            </div>
+            <div class="fact-content">
+              <span class="badge badge-fact">FACT</span>
+              <p class="fact-text"><strong>Fact:</strong> SIPs can start from small amounts. Consistency matters more than the first contribution.</p>
+              <div class="hover-prompt fact-prompt">&larr; BACK TO MYTH</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" aria-labelledby="cta-title"><div class="container"><h2 id="cta-title">Turn <span>Rs. 100</span> Into<br />A Lifetime Of Growth</h2><p>Trusted by millions of investors to achieve their long-term financial goals</p><div><a class="button" href="#schemes">Start SIP Now <i class="bi bi-arrow-right"></i></a><a class="button outline" href="#schemes">Invest Lumpsum</a></div></div></section>
+  </main>
+
+  <aside class="disclaimer" aria-label="Important disclaimer"><div class="container"><p><b>Important Disclaimer:</b> Mutual fund investments are subject to market risks. Read all scheme-related documents carefully before investing. Past performance is not an indicator of future returns. All Mutual Fund investors have to go through a one-time KYC process. <b>MUTUAL FUND INVESTMENTS ARE SUBJECT TO MARKET RISKS, READ ALL SCHEME RELATED DOCUMENTS CAREFULLY.</b></p></div></aside>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M7.4 12c2.4-4.2 6.8-4.2 9.2 0-2.4 4.2-6.8 4.2-9.2 0Z" fill="currentColor" /></svg></span><span class="brand-copy"><strong>Edelweiss</strong><small>Mutual Fund</small></span></a><p>Simplifying investments. Building long-lasting wealth. One investor at a time.</p><nav aria-label="Social links"><a href="#"><i class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-twitter-x"></i></a><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-youtube"></i></a></nav><small>(C) 2026 Edelweiss Asset Management Limited - CIN: U65991MH2007PLC173409 - www.edelweissmf.com</small></div></footer>
+
+  <script>
+    const monthly = document.querySelector('#monthly');
+    const years = document.querySelector('#years');
+    const rate = document.querySelector('#rate');
+    const monthlyLabelEl = document.querySelector('#monthlyLabel');
+    const yearsLabelEl = document.querySelector('#yearsLabel');
+    const rateLabelEl = document.querySelector('#rateLabel');
+    const futureValueEl = document.querySelector('#futureValue');
+    const investedValueEl = document.querySelector('#investedValue');
+    const returnsValueEl = document.querySelector('#returnsValue');
+    const sparkLabelEl = document.querySelector('#sparkLabel');
+    const sparkBadgeEl = document.querySelector('#sparkBadge');
+    const linePathEl = document.querySelector('#linePath');
+    const areaPathEl = document.querySelector('#areaPath');
+    const endDotEl = document.querySelector('#endDot');
+    const rupee = new Intl.NumberFormat('en-IN');
+
+    function sipValue(m, y, r) {
+      const monthlyRate = r / 100 / 12;
+      const n = y * 12;
+      return monthlyRate ? m * ((Math.pow(1 + monthlyRate, n) - 1) / monthlyRate) * (1 + monthlyRate) : m * n;
+    }
+
+    function lakh(value) { return '₹' + (value / 100000).toFixed(2) + ' L'; }
+
+    function pathFrom(points) {
+      let d = `M${points[0][0]},${points[0][1]}`;
+      for (let i = 1; i < points.length; i++) {
+        const prev = points[i - 1], curr = points[i], mid = (prev[0] + curr[0]) / 2;
+        d += ` C${mid},${prev[1]} ${mid},${curr[1]} ${curr[0]},${curr[1]}`;
+      }
+      return d;
+    }
+
+    function updateCalculator() {
+      const m = Number(monthly.value), y = Number(years.value), r = Number(rate.value);
+      const future = sipValue(m, y, r), invested = m * y * 12;
+      monthlyLabelEl.textContent = '₹' + rupee.format(m);
+      yearsLabelEl.textContent = y + (y === 1 ? ' Year' : ' Years');
+      rateLabelEl.textContent = r.toFixed(2) + '%';
+      futureValueEl.textContent = lakh(future);
+      investedValueEl.textContent = lakh(invested);
+      returnsValueEl.textContent = lakh(future - invested);
+      sparkLabelEl.textContent = lakh(future);
+
+      [monthly, years, rate].forEach(el => {
+        const pct = ((el.value - el.min) / (el.max - el.min)) * 100;
+        el.style.background = `linear-gradient(to right, #0b4ecb ${pct}%, #e2e8f0 ${pct}%)`;
+      });
+
+      const steps = Math.max(3, Math.min(y, 15));
+      const points = Array.from({ length: steps + 1 }, (_, i) => {
+        const year = (y / steps) * i;
+        const val = i ? sipValue(m, year, r) : 0;
+        return [Math.round((i / steps) * 520), Math.round(122 - (val / future) * 112)];
+      });
+      const d = pathFrom(points);
+      linePathEl.setAttribute('d', d);
+      areaPathEl.setAttribute('d', `${d} L520,130 L0,130 Z`);
+      const lastPoint = points[points.length - 1];
+      endDotEl.setAttribute('cx', lastPoint[0]);
+      endDotEl.setAttribute('cy', lastPoint[1]);
+      if (sparkBadgeEl) {
+        sparkBadgeEl.style.left = `${(lastPoint[0] / 520) * 100}%`;
+        sparkBadgeEl.style.top = `${(lastPoint[1] / 130) * 100}%`;
+      }
+    }
+
+    [monthly, years, rate].forEach(el => el.addEventListener('input', updateCalculator));
+    document.querySelectorAll('.tabs button').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tabs button').forEach(button => button.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.textContent.trim();
+        document.querySelectorAll('.scheme-row').forEach(row => { row.hidden = filter !== 'All' && row.dataset.category !== filter; });
+      });
+    });
+    updateCalculator();
+  </script>
+</body>
+</html>
