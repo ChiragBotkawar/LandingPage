@@ -12,12 +12,13 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <nav class="navbar" aria-label="Main navigation">
+<nav class="navbar" aria-label="Main navigation">
     <div class="container nav-inner">
       <a class="brand" href="#" aria-label="Edelweiss Mutual Fund home">
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M7.4 12c2.4-4.2 6.8-4.2 9.2 0-2.4 4.2-6.8 4.2-9.2 0Z" fill="currentColor" /></svg></span>
         <span class="brand-copy"><strong>Edelweiss</strong><small>Mutual Fund</small></span>
       </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><i class="bi bi-list"></i></button>
       <a class="button button-small" href="#schemes">Quick Invest <i class="bi bi-arrow-right"></i></a>
     </div>
   </nav>
@@ -230,7 +231,7 @@
         <h2 id="myths-title">Myth vs Fact: <span>SIP</span> edition</h2>
         <p class="myths-subtitle">Three things people get wrong about Systematic Investment Plans, and what the reality actually is.</p>
         <div class="myth-grid">
-          <article class="myth-card">
+<article class="myth-card" data-myth>
             <div class="myth-content">
               <span class="badge badge-myth">MYTH</span>
               <h3 class="myth-quote">"SIPs only work in a rising market."</h3>
@@ -243,7 +244,7 @@
             </div>
           </article>
 
-          <article class="myth-card">
+          <article class="myth-card" data-myth>
             <div class="myth-content">
               <span class="badge badge-myth">MYTH</span>
               <h3 class="myth-quote">"SIPs and mutual funds are the same thing."</h3>
@@ -256,7 +257,7 @@
             </div>
           </article>
 
-          <article class="myth-card">
+          <article class="myth-card" data-myth>
             <div class="myth-content">
               <span class="badge badge-myth">MYTH</span>
               <h3 class="myth-quote">"You need a large amount to start a SIP."</h3>
@@ -279,7 +280,29 @@
 
   <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="23" height="23"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M7.4 12c2.4-4.2 6.8-4.2 9.2 0-2.4 4.2-6.8 4.2-9.2 0Z" fill="currentColor" /></svg></span><span class="brand-copy"><strong>Edelweiss</strong><small>Mutual Fund</small></span></a><p>Simplifying investments. Building long-lasting wealth. One investor at a time.</p><nav aria-label="Social links"><a href="#"><i class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-twitter-x"></i></a><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-youtube"></i></a></nav><small>(C) 2026 Edelweiss Asset Management Limited - CIN: U65991MH2007PLC173409 - www.edelweissmf.com</small></div></footer>
 
-  <script>
+<script>
+    // Nav toggle
+    const navToggle = document.querySelector('#navToggle');
+    if (navToggle) {
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', !expanded);
+        navToggle.querySelector('i').className = expanded ? 'bi bi-list' : 'bi bi-x-lg';
+        document.querySelector('.nav-inner').classList.toggle('nav-open');
+      });
+    }
+
+    // Myth card touch toggle
+    document.querySelectorAll('[data-myth]').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (window.innerWidth < 980 || 'ontouchstart' in window) {
+          e.stopPropagation();
+          card.classList.toggle('tapped');
+        }
+      });
+    });
+
+    // SIP Calculator
     const monthly = document.querySelector('#monthly');
     const years = document.querySelector('#years');
     const rate = document.querySelector('#rate');
